@@ -25,7 +25,7 @@ installs.
 |---|---|---|
 | [`apps/react`](apps/react/README.md) | React on Cloudflare | Available |
 | [`apps/tanstack-start`](apps/tanstack-start/README.md) | TanStack Start (React) on Cloudflare | Available |
-| `apps/tanstack-start-solid` | TanStack Start with Solid.js on Cloudflare | Planned |
+| [`apps/tanstack-start-solid`](apps/tanstack-start-solid/README.md) | TanStack Start with Solid.js on Cloudflare | Available |
 
 The three examples cover the same starting point at increasing levels of
 framework integration:

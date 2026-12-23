@@ -1,0 +1,40 @@
+{
+  "name": "tanstack-start-solid",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "imports": {
+    "#/*": "./src/*"
+  },
+  "scripts": {
+    "dev": "cf dev",
+    "build": "cf build && tsc --noEmit",
+    "preview": "vite preview",
+    "deploy": "cf deploy",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "check": "cf workers types && biome check . && tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "cf workers types && tsc --noEmit",
+    "cf-typegen": "cf workers types"
+  },
+  "dependencies": {
+    "@tanstack/solid-router": "catalog:",
+    "@tanstack/solid-start": "catalog:",
+    "solid-js": "catalog:"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "catalog:",
+    "@cloudflare/vite-plugin": "catalog:",
+    "@solidjs/testing-library": "catalog:",
+    "@testing-library/dom": "catalog:",
+    "@types/node": "catalog:",
+    "cf": "catalog:",
+    "jsdom": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plugin-solid": "catalog:",
+    "vitest": "catalog:"
+  }
+}
