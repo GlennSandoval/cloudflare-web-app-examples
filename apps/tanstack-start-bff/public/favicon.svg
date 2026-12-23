@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>TanStack Start BFF on Cloudflare</title>
+  <rect width="32" height="32" rx="7" fill="#1d4ed8" />
+  <path d="M9 10h14v3h-5.5v10h-3V13H9v-3z" fill="#ffffff" />
+  <circle cx="22.5" cy="21.5" r="2" fill="#ffffff" />
+</svg>

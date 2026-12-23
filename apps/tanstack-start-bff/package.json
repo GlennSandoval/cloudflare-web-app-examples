@@ -1,0 +1,45 @@
+{
+  "name": "tanstack-start-bff",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "imports": {
+    "#/*": "./src/*"
+  },
+  "scripts": {
+    "copy:swagger-ui": "node scripts/copy-swagger-ui.mjs",
+    "dev": "pnpm run copy:swagger-ui && cf dev",
+    "build": "pnpm run copy:swagger-ui && cf build && tsc --noEmit",
+    "preview": "pnpm run copy:swagger-ui && vite preview",
+    "deploy": "pnpm run copy:swagger-ui && cf deploy",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "check": "cf workers types && biome check . && tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "cf workers types && tsc --noEmit",
+    "cf-typegen": "cf workers types"
+  },
+  "dependencies": {
+    "@tanstack/react-router": "catalog:",
+    "@tanstack/react-start": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "catalog:",
+    "@cloudflare/vite-plugin": "catalog:",
+    "@testing-library/dom": "catalog:",
+    "@testing-library/react": "catalog:",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "cf": "catalog:",
+    "jsdom": "catalog:",
+    "swagger-ui-dist": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vitest": "catalog:"
+  }
+}

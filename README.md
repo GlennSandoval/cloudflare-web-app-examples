@@ -26,9 +26,10 @@ installs.
 | [`apps/react`](apps/react/README.md) | React on Cloudflare | Available |
 | [`apps/tanstack-start`](apps/tanstack-start/README.md) | TanStack Start (React) on Cloudflare | Available |
 | [`apps/tanstack-start-solid`](apps/tanstack-start-solid/README.md) | TanStack Start with Solid.js on Cloudflare | Available |
+| [`apps/tanstack-start-bff`](apps/tanstack-start-bff/README.md) | TanStack Start with a Worker REST BFF on Cloudflare | Available |
 
-The three examples cover the same starting point at increasing levels of
-framework integration:
+The examples cover the same starting point at increasing levels of framework
+integration:
 
 - **React only** — a client-side React app with no meta-framework, the
   simplest baseline.
@@ -37,6 +38,8 @@ framework integration:
 - **TanStack Start with Solid.js** — the same TanStack Start model with
   Solid.js as the UI library, for a smaller and more fine-grained reactive
   runtime.
+- **TanStack Start BFF** — a React client backed by a Worker REST API with
+  mock database and backend calls, compute in the Worker and Swagger docs.
 
 ## Conventions
 
