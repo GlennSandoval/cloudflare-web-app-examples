@@ -6,6 +6,7 @@ dist/
 coverage/
 
 # Cloudflare
+.cloudflare/
 .wrangler/
 .dev.vars
 .dev.vars.*
