@@ -24,7 +24,7 @@ installs.
 | Example | Stack | Status |
 |---|---|---|
 | [`apps/react`](apps/react/README.md) | React on Cloudflare | Available |
-| `apps/tanstack-start` | TanStack Start (React) on Cloudflare | Planned |
+| [`apps/tanstack-start`](apps/tanstack-start/README.md) | TanStack Start (React) on Cloudflare | Available |
 | `apps/tanstack-start-solid` | TanStack Start with Solid.js on Cloudflare | Planned |
 
 The three examples cover the same starting point at increasing levels of
